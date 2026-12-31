@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh LFA Living Landscapes weather wallpaper every 15 minutes
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "lfa.desktop-widgets",
+  "name": "LFA Desktop Widgets",
+  "version": "1.0.0",
+  "author": "LFA Interiors and Construction LLC",
+  "description": "Original LFA Dorado right-side desktop widgets: Clima, Sistema, and Últimas noticias",
+  "kinds": ["service"],
+  "entryPoints": {
+    "service": "DesktopWidgets.qml"
+  }
+}

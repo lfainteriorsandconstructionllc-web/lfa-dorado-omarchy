@@ -1,0 +1,16 @@
+{
+  "weather": "Weather",
+  "system": "System",
+  "news": "Latest News",
+  "cpu": "CPU",
+  "memory": "Memory",
+  "disk": "Disk",
+  "temperature": "Temperature",
+  "feels": "Feels",
+  "wind": "Wind",
+  "humidity": "Humidity",
+  "loading": "Loading…",
+  "newsError": "Could not load news. Check connection.",
+  "weatherError": "Could not load weather.",
+  "refresh": "Refresh"
+}

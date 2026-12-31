@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lfa.noticias",
+  "name": "LFA Noticias",
+  "version": "1.0.0",
+  "author": "LFA Interiors and Construction LLC",
+  "description": "Latest news RSS widget ported from org.lfa.noticias",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "LFA Noticias",
+    "description": "Latest Google News headlines in Spanish",
+    "category": "Info",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

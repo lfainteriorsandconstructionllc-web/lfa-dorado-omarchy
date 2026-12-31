@@ -1,0 +1,6 @@
+{
+  "title": "Latest News",
+  "tooltip": "LFA News",
+  "loading": "Loading news…",
+  "error": "Could not load news. Check connection."
+}

@@ -1,0 +1,16 @@
+{
+  "weather": "Clima",
+  "system": "Sistema",
+  "news": "Últimas noticias",
+  "cpu": "CPU",
+  "memory": "Memoria",
+  "disk": "Disco",
+  "temperature": "Temperatura",
+  "feels": "Sensación",
+  "wind": "Viento",
+  "humidity": "Humedad",
+  "loading": "Cargando…",
+  "newsError": "No se pudieron cargar las noticias. Revisa la conexión.",
+  "weatherError": "No se pudo cargar el clima.",
+  "refresh": "Actualizar"
+}

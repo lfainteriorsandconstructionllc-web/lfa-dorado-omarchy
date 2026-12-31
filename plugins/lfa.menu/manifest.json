@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lfa.menu",
+  "name": "LFA Menu",
+  "version": "1.0.0",
+  "author": "LFA Interiors and Construction LLC",
+  "description": "Official LFA Dorado launcher button for the Omarchy bar",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "LFA Menu",
+    "description": "Official LFA Dorado launcher button",
+    "category": "Navigation",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}

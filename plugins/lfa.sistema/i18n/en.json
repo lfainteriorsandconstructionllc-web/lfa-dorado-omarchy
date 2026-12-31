@@ -1,0 +1,8 @@
+{
+  "title": "System",
+  "tooltip": "LFA System Monitor",
+  "cpu": "CPU",
+  "memory": "Memory",
+  "disk": "Disk",
+  "temperature": "Temperature"
+}

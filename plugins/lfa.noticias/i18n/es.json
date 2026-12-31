@@ -1,0 +1,6 @@
+{
+  "title": "Últimas noticias",
+  "tooltip": "Noticias LFA",
+  "loading": "Cargando noticias…",
+  "error": "No se pudieron cargar las noticias. Revisa la conexión."
+}

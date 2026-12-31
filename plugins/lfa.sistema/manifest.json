@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lfa.sistema",
+  "name": "LFA Sistema",
+  "version": "1.0.0",
+  "author": "LFA Interiors and Construction LLC",
+  "description": "LFA Dorado system monitor widget (CPU, Memory, Disk, Temperature)",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "LFA Sistema",
+    "description": "CPU, Memory, Disk, and Temperature bars in the LFA Dorado palette",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
